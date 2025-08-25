@@ -4,3 +4,5 @@ pylatexenc==2.10
 qiskit==1.0.2
 qiskit-aer==0.14.1
 matplotlib==3.8.4
+tqdm
+scipy
